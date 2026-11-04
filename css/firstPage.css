@@ -186,7 +186,7 @@ body{
     display: block;
     margin: 20px auto;
 }
-.thought_section{
+/* .thought_section{
     max-width: 800px;
     margin: 30px auto;
     padding: 30px 20px;
@@ -217,4 +217,4 @@ body{
 }
 .thought_section button:hover{
     transform: translateY(-3px);
-}
+} */
