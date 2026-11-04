@@ -12,7 +12,7 @@
     font-size: 0.85rem;
     color: #d8d5dc;
 }
-/* 
+
 .countdown_box{
     display: flex;
     gap: 12px;
@@ -51,7 +51,7 @@
 .highlight_list{
     margin: 0 0 25px 40px;
     color: #d8d5dc;
-    line-height: 1.8; */
+    line-height: 1.8;
 }
 
 .call_link{
