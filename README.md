@@ -1,7 +1,7 @@
 # Spandan 2K26
 
 Website for **Spandan**, the annual national-level fest of Prestige Institute of Management & Research (PIMR), Gwalior. Plain HTML, CSS and JavaScript, no build step.
-
+ ,,
 ## Run it
 
 Open `spandanFront/openning.html` in a browser, or serve the folder:
